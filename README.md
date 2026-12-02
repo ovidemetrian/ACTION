@@ -120,7 +120,7 @@ Built in collaboration with **Claude** (Anthropic)
 
 🎥 [Möbius Bar on YouTube](https://youtube.com/@mobiusbar) · ✉️ ovidemetrian@gmail.com
 
-*Lumină, nu vrăjală.* Light, not trickery.
+*Lumină, nu vrăjală.* Light, not trickery, not deception.
 
 <sub>© 2026 Ovidiu Mircea Demetrian. All rights reserved.</sub>
 
