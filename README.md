@@ -125,3 +125,6 @@ Built in collaboration with **Claude** (Anthropic)
 <sub>© 2026 Ovidiu Mircea Demetrian. All rights reserved.</sub>
 
 </div>
+
+## License
+© 2026 Ovidiu Demetrian (Ovi) / Media Content Delivery LLC. All rights reserved. See [LICENSE](LICENSE). No reuse, redistribution or AI training without written permission.
